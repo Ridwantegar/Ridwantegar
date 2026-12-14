@@ -83,8 +83,7 @@ const ridwan = {
 ## 📊 Statistik GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ridwantegar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=F3CF63&icon_color=D4A52C" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ridwantegar&layout=compact&theme=tokyonight&hide_border=true&title_color=F3CF63" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ridwantegar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&hide=stars&title_color=F3CF63&icon_color=D4A52C" />
 </p>
 
 <p align="center">
