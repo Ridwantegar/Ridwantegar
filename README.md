@@ -90,5 +90,16 @@ const ridwan = {
   <img src="https://streak-stats.demolab.com?user=Ridwantegar&theme=tokyonight&hide_border=true&ring=D4A52C&fire=F3CF63&currStreakLabel=F3CF63" />
 </p>
 
+---
+
+## ☕ Dukung Saya
+
+<p align="center">
+  Kalau karya saya bermanfaat, traktir kopi lewat Saweria 🙏<br><br>
+  <a href="https://saweria.co/Husen01">
+    <img src="https://img.shields.io/badge/Dukung%20saya-Saweria-FAAE2B?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=121212" alt="Saweria" />
+  </a>
+</p>
+
 <!-- Footer -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F3CF63,50:8a6a1f,100:121212&height=120&section=footer" />
